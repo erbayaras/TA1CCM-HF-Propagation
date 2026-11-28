@@ -2,15 +2,13 @@
   "sfi": 91,
   "kp": 3.67,
   "a": 4,
-  "xray": "B6.2",
-  "updated_utc": "2026-11-28 18:08 UTC",
+  "xray": "B4.5",
+  "updated_utc": "2026-11-28 19:25 UTC",
   "observations": {
     "sfi": "2026-11-27T20:00:00 UTC",
     "kp": "2026-11-28T15:00:00 UTC",
     "a": "2026-11-27 UTC (derived from 8 three-hour a indices)",
-    "xray": "2026-11-28T17:11:00Z UTC"
+    "xray": "2026-11-28T19:22:00Z UTC"
   },
-  "errors": [
-    "X-ray: Extra data: line 1 column 163300 (char 163299)"
-  ]
+  "errors": []
 }
