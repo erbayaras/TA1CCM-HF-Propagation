@@ -1,14 +1,14 @@
 {
   "sfi": 102,
-  "kp": 1.0,
+  "kp": 1.33,
   "a": 11,
-  "xray": "B5.6",
-  "updated_utc": "2026-11-30 03:02 UTC",
+  "xray": "B3.7",
+  "updated_utc": "2026-11-30 14:07 UTC",
   "observations": {
     "sfi": "2026-11-29T20:00:00 UTC",
-    "kp": "2026-11-30T00:00:00 UTC",
+    "kp": "2026-11-30T09:00:00 UTC",
     "a": "2026-11-29 UTC (derived from 8 three-hour a indices)",
-    "xray": "2026-11-30T02:58:00Z UTC"
+    "xray": "2026-11-30T14:04:00Z UTC"
   },
   "errors": []
 }
